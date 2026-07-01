@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm ... from ....<br><br>- 🔭 I’m working as ...<br>- 📚 I'm currently learning ...<br>- ⚡ In my free time I ...</p>
+<p align="left">I'm Ajay Kumar Mourya from Delhi <br><br>- 🔭 I’m working as IT & Devops Engineer <br>- 📚 I'm currently learning Docker and AWS<br>- ⚡ In my free time I love to reading books and watching movies</p>
 
 ###
 
